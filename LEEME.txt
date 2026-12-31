@@ -1,0 +1,4 @@
+MULANTIME V2.3
+Publica index.html, manifest.json, sw.js e icon.png juntos en un alojamiento estático HTTPS (por ejemplo GitHub Pages o Cloudflare Pages). Abre la URL HTTPS en Safari del iPhone, toca Compartir y Añadir a pantalla de inicio. Abre el icono con conexión inicialmente. Después comprueba el modo avión. No abras directamente el ZIP para instalar la PWA. Los datos se guardan en el almacenamiento local del navegador, no en un servidor. Exporta copias JSON regularmente; borrar datos del navegador o desinstalar puede perder registros. No hay sincronización entre dispositivos.
+
+Festivos oficiales de Palma 2027; otros años requieren actualización.
